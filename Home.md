@@ -1,1 +1,1 @@
-You can build the program from source code using Visual Studio 2017 with .NET Standard 1.0 and .NET Framework 4.5 installed.
+You can build the program from source code using Visual Studio 2017 with .NET Standard 1.0 and .NET Framework 4.5 installed.Or you can use release version [here](https://github.com/davemk99/DriversList/releases)
