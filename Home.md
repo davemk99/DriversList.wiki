@@ -1,0 +1,1 @@
+You can build the program from source code using Visual Studio 2017 with .NET Standard 1.0 and .NET Framework 4.5 installed.
